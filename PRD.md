@@ -62,7 +62,7 @@ The show's score (Theodore Shapiro) uses minimalist, clinical textures: sparse p
 ### Phase 1: Pre-Production
 
 **Beat Sourcing & Selection**
-- Source 14-18 beats to select final 10-14 for the project
+- Source 14-18 beats from **BeatStars** to select final 10-14 for the project
 - Selection criteria:
   - Matches the emotional palette (dread, wonder, rebellion, tenderness, paranoia)
   - Supports the thematic arc of the mixtape
@@ -90,7 +90,7 @@ The show's score (Theodore Shapiro) uses minimalist, clinical textures: sparse p
 ### Phase 3: Audio Engineering
 
 **Remastering**
-- Send stems/rough mixes to audio engineer(s)
+- Send stems/rough mixes to audio engineer (engineer already selected)
 - Deliverables from engineer:
   - Mixed and mastered WAV files (16-bit/44.1kHz for streaming)
   - Instrumental versions (optional, for content/marketing use)
@@ -120,11 +120,11 @@ The show's score (Theodore Shapiro) uses minimalist, clinical textures: sparse p
 ### Phase 5: Music Videos (Select Tracks)
 
 - Identify 2-4 tracks for music video treatment
-- Video style options:
+- Video style: **Mix of styles** per track, selected from:
   - Conceptual/narrative (Severance-inspired visuals)
   - Performance-based
   - Lyric/visualizer videos (lower cost, faster turnaround)
-  - AI-assisted visual generation
+  - AI-assisted visual generation (Runway, Sora, etc.)
 - Production considerations:
   - Budget per video
   - Timeline (stagger releases for sustained engagement)
