@@ -200,36 +200,40 @@ The show's score (Theodore Shapiro) uses minimalist, clinical textures: sparse p
 
 ## Budget Considerations
 
+**Total Budget Ceiling: $3,000 - $5,000**
+
 | Category | Estimate | Notes |
 |----------|----------|-------|
-| Beat purchases (10-14) | TBD | Depends on producer pricing and license type |
-| Audio engineering/mastering | TBD | Per-track or album rate; 1-2 revision rounds |
+| Beat purchases (10-14) | $500 - $1,500 | BeatStars; depends on license type (lease vs. exclusive) |
+| Audio engineering/mastering | $1,000 - $2,000 | Engineer already selected; per-track or album rate |
 | Distribution (annual) | ~$20-50/yr | DistroKid or similar; covers unlimited releases |
-| Album artwork | TBD | Commission or self-created |
-| Music videos (2-4) | TBD | Range: $0 (DIY/AI) to $X,XXX (professional) |
-| Social media promotion | TBD | Organic vs. paid promotion budget |
-| **Total** | **TBD** | **Finalize after beat sourcing and engineer quotes** |
+| Album artwork | $100 - $500 | Commission or self-created |
+| Music videos (2-4) | $500 - $1,500 | Mix of AI-generated, lyric videos, and performance |
+| Social media promotion | $0 - $500 | Organic-first; paid promotion if budget allows |
+| **Total** | **$2,120 - $5,550** | **Target: stay within $3,000 - $5,000 ceiling** |
 
 ---
 
 ## Timeline & Milestones
 
+**Target Release: Fall 2026 (September - October)**
+
 | Phase | Milestone | Target Date | Status |
 |-------|-----------|-------------|--------|
-| Pre-Production | Beat sourcing complete (14-18 candidates) | TBD | Not Started |
-| Pre-Production | Final tracklist locked (10-14 tracks) | TBD | Not Started |
-| Pre-Production | Concepts/hooks drafted for all tracks | TBD | Not Started |
-| Recording | All tracks recorded in Ableton | TBD | Not Started |
-| Recording | Rough mixes reviewed and approved | TBD | Not Started |
-| Engineering | Stems sent to audio engineer | TBD | Not Started |
-| Engineering | Final masters received and approved | TBD | Not Started |
-| Branding | Album artwork and visual assets complete | TBD | Not Started |
-| Distribution | Distributor selected and account set up | TBD | Not Started |
-| Distribution | Release uploaded and scheduled | TBD | Not Started |
-| Marketing | Pre-release campaign begins | TBD | Not Started |
-| Release | Mixtape goes live on streaming platforms | TBD | Not Started |
-| Post-Release | First music video released | TBD | Not Started |
-| Post-Release | Marketing wrap-up | TBD | Not Started |
+| Pre-Production | Beat sourcing complete (14-18 candidates) | Apr 2026 | Not Started |
+| Pre-Production | Final tracklist locked (10-14 tracks) | May 2026 | Not Started |
+| Pre-Production | Concepts/hooks drafted for all tracks | May 2026 | Not Started |
+| Recording | All tracks recorded in Ableton | Jun - Jul 2026 | Not Started |
+| Recording | Rough mixes reviewed and approved | Jul 2026 | Not Started |
+| Engineering | Stems sent to audio engineer | Jul 2026 | Not Started |
+| Engineering | Final masters received and approved | Aug 2026 | Not Started |
+| Branding | Album artwork and visual assets complete | Aug 2026 | Not Started |
+| Distribution | Distributor selected and account set up | Aug 2026 | Not Started |
+| Distribution | Release uploaded and scheduled | Sep 2026 | Not Started |
+| Marketing | Pre-release campaign begins | Aug - Sep 2026 | Not Started |
+| Release | Mixtape goes live on streaming platforms | Sep - Oct 2026 | Not Started |
+| Post-Release | First music video released | Oct 2026 | Not Started |
+| Post-Release | Marketing wrap-up | Nov 2026 | Not Started |
 
 ---
 
@@ -248,14 +252,14 @@ The show's score (Theodore Shapiro) uses minimalist, clinical textures: sparse p
 
 ## Open Questions
 
-- [ ] Final artist name for release
-- [ ] Final project title (or keep "Severence Mixtape")
-- [ ] Target release date / season
-- [ ] Budget ceiling for the project
-- [ ] Preferred beat producers or marketplaces
-- [ ] Audio engineer selection
-- [ ] Music video style preference
-- [ ] Whether to release singles ahead of the full project
+- [x] Final artist name for release — **Phrase** (a.k.a. Jeremy B.)
+- [x] Final project title — **Severence Mixtape**
+- [x] Target release date / season — **Fall 2026 (Sep-Oct)**
+- [x] Budget ceiling — **$3,000 - $5,000**
+- [x] Preferred beat marketplace — **BeatStars**
+- [x] Audio engineer selection — **Selected (already have one)**
+- [x] Music video style preference — **Mix of styles per track**
+- [ ] Whether to release singles ahead of the full project — TBD
 
 ---
 
