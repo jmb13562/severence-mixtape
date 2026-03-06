@@ -161,8 +161,8 @@ The show's score (Theodore Shapiro) uses minimalist, clinical textures: sparse p
 ## Branding & Visual Identity
 
 ### Artist Identity
-- Artist name: TBD
-- Project title: *Severence Mixtape* (working title)
+- Artist name: **Phrase** (a.k.a. **Jeremy B.** — Severance-style innie alias)
+- Project title: **Severence Mixtape**
 - Tagline/concept line: TBD
 
 ### Artwork
